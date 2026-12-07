@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+.env
+.env.*
+!.env.example
+
+# Local AI assistant and internal docs (kept on disk, not in Git)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+docs/
